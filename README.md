@@ -73,7 +73,7 @@ Always grab the latest release for the most stable and optimized experience.
 FlaxyIDE is shaped by the people who use it. Here is what is on the radar, and where you can add your own ideas.
 
 ### On the radar
-I'm creating Issues for things, that will be added. 
+I'm creating Issues for things, that will be added. [Click Here!](https://github.com/timinside/BetterDevelNext/issues?q=is%3Aissue+assignee%3Atiminside)
 
 ### Make a wish
 
